@@ -14,8 +14,16 @@ $ curl -fsSL https://ollama.com/install.sh | sh
 
 $ ollama pull mistral
 
+$ ollama pull hf.co/AtomicChat/Qwen-Image-2.1-Turbo-Uncensored-GGUF:F16
+
 -models location
+
 $ ls ~/.ollama/models/blobs 
 
+-mv/copy to webui models folder
+
+$ cp -r ~/.ollama/models/blobs  ~/Library/Application Support/open-webui/models
+
 -exit cli chat
+
 $ \bye
